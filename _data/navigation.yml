@@ -1,8 +1,17 @@
 - name: instagram
   link: https://instagram.com/skennycomedy
+  type: social
 - name: x
   link: https://x.com/skennycomedy
+  type: social
 - name: youtube
   link: https://youtube.com/@skennycomedy
+  type: social
+- name: tiktok
+  link: https://tiktok.com/@skennycomedy
+  type: social
+- name: facebook
+  link: https://facebook.com/skenny24
+  type: social
 - name: bio
   link: /about.html

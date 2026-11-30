@@ -12,11 +12,16 @@
 		<a href="/" class="header-text">sarah kenny | stand-up comedy</a>
 		<nav class="nav">
 		    <div class="social-links">
-			{% for item in site.data.navigation %}
+			{% for item in site.data.navigation %}{% if item.type == 'social' %}
 			<a href="{{ item.link }}" class="social-link social-{{ item.name }}{% if page.url == item.link %} current{% endif %}">{{ item.name }}</a>
-			{% endfor %}
+			{% endif %}{% endfor %}
 		    </div>
-		    <div class="contact-line">contact: <a href="mailto:skennycomedy@gmail.com" class="contact-links">skennycomedy@gmail.com</a></div>
+		    <div class="contact-line">
+			{% for item in site.data.navigation %}{% if item.type != 'social' %}
+			<a href="{{ item.link }}" class="{% if page.url == item.link %}current{% endif %}">{{ item.name }}</a> |
+			{% endif %}{% endfor %}
+			contact: <a href="mailto:skennycomedy@gmail.com" class="contact-links">skennycomedy@gmail.com</a>
+		    </div>
 		</nav>
 	    </div>
 	</header>
