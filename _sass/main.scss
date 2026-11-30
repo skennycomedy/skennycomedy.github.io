@@ -4,7 +4,7 @@ body {showstable td:nth-child(4) {
 }  background-color: #111109;
   color: #fff;
   font-family: sans-serif;
-  padding-top: 80px; /* Adjust this based on your actual header height */
+  padding-top: 110px;
 }
 
 a {
@@ -113,26 +113,64 @@ code {
 
 
 
-.nav a {
-  color: #fff;
-  margin-right: 1em;
-  text-decoration: none;
-}
-
 .nav {
   text-align: center;
 }
 
-.nav a:hover {
-  text-decoration: underline;
+.social-links {
+  font-size: 1.35em;
+  margin-bottom: 0.3em;
+
+  a {
+    margin-right: 1em;
+    text-decoration: none;
+    font-weight: bold;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.social-instagram {
+  color: #e1306c;
+  &:hover { color: #f06090; }
+}
+
+.social-x {
+  color: #aaaaaa;
+  &:hover { color: #cccccc; }
+}
+
+.social-youtube {
+  color: #ff4444;
+  &:hover { color: #ff7777; }
+}
+
+.social-bio {
+  color: #fff;
+  &:hover { color: #0af; }
+}
+
+.contact-line {
+  font-size: 0.95em;
+  color: #ccc;
+
+  .contact-links {
+    color: #0af;
+
+    &:hover {
+      color: #0cf;
+    }
+  }
 }
 
 .header-text {
   display: block;
   color: #fff;
-  font-size: 2.0em;
+  font-size: 2.6em;
   margin-right: 0;
-  margin-bottom: 0.5em;
+  margin-bottom: 0.4em;
   text-decoration: none;
 
   &:hover {
@@ -256,12 +294,16 @@ code {
 
 @media (max-width: 800px) {
   body {
-    padding-top: 115px;
+    padding-top: 145px;
   }
 
   .header-text {
-    font-size: clamp(1em, 5vw, 1.25em);
+    font-size: clamp(1.2em, 5vw, 1.6em);
     white-space: nowrap;
+  }
+
+  .social-links {
+    font-size: 1.1em;
   }
 
   .nav {
